@@ -1,4 +1,4 @@
 # 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
-pytest>=8
+pytest>=9.2.0
 -r requirements.txt
 -r requirements-optional.txt
